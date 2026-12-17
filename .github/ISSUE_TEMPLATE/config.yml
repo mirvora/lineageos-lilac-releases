@@ -1,5 +1,8 @@
 blank_issues_enabled: false
 contact_links:
+  - name: XDA thread (questions, install help)
+    url: https://xdaforums.com/t/rom-a17-unofficial-lineageos-24-0-for-sony-xperia-xz1-compact-lilac-ksu.4813288/
+    about: install questions and general chat go here
   - name: Kernel source
     url: https://github.com/mirvora/android_kernel_sony_msm8998
     about: kernel bugs can go on the kernel repo
