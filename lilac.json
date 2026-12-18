@@ -1,26 +1,14 @@
 [
   {
-    "datetime": 1797552832,
+    "datetime": 1797589652,
     "version": "24.0",
     "type": "unofficial",
     "files": [
       {
-        "filename": "lineage-24.0-20261218-UNOFFICIAL-lilac-gapps-mirvora.zip",
-        "variant": "gapps",
-        "datetime": 1797552832,
-        "sha256": "3726e918918e1ebd5f7cfae026d3cae1fb12a09b8a1eaedb014cd6d76bd32830",
-        "size": 1488020790,
-        "url": "https://github.com/mirvora/lineageos-lilac-releases/releases/download/lineage-24.0-20261218/lineage-24.0-20261218-UNOFFICIAL-lilac-gapps-mirvora.zip",
-        "os_sdk_level": 37,
-        "os_patch_level": "2026-12-01"
-      },
-      {
-        "filename": "lineage-24.0-20261218-UNOFFICIAL-lilac-mirvora.zip",
-        "variant": "vanilla",
-        "datetime": 1797552152,
-        "sha256": "4da5bb514db1e4e8de5a1f53cb37354c0e8f243d17ac753b1d2831f544854e7f",
-        "size": 1178627674,
-        "url": "https://github.com/mirvora/lineageos-lilac-releases/releases/download/lineage-24.0-20261218/lineage-24.0-20261218-UNOFFICIAL-lilac-mirvora.zip",
+        "filename": "lineage-24.0-20261218-r2-UNOFFICIAL-lilac-mirvora.zip",
+        "sha256": "4c1e51f08140e0224066aa905a8e0d494325489129488be5f7f6f0fb8ea3155b",
+        "size": 1178613394,
+        "url": "https://github.com/mirvora/lineageos-lilac-releases/releases/download/lineage-24.0-20261218-r2/lineage-24.0-20261218-r2-UNOFFICIAL-lilac-mirvora.zip",
         "os_sdk_level": 37,
         "os_patch_level": "2026-12-01"
       }
