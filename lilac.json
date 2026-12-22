@@ -1,14 +1,14 @@
 [
   {
-    "datetime": 1797874018,
+    "datetime": 1797896348,
     "version": "24.0",
     "type": "unofficial",
     "files": [
       {
-        "filename": "lineage-24.0-20261221-r5-UNOFFICIAL-lilac-mirvora.zip",
-        "sha256": "1ae11a980a428ab24308311bc85faa511f0675ad6e46abf5702700ddea822f48",
-        "size": 1178451066,
-        "url": "https://github.com/mirvora/lineageos-lilac-releases/releases/download/lineage-24.0-20261221-r5/lineage-24.0-20261221-r5-UNOFFICIAL-lilac-mirvora.zip",
+        "filename": "lineage-24.0-20261221-r6-UNOFFICIAL-lilac-mirvora.zip",
+        "sha256": "078e6b23e9ca95e334eb48eadcd17209c81b88826e6bef4c0f7810c0ac7978ac",
+        "size": 1178458088,
+        "url": "https://github.com/mirvora/lineageos-lilac-releases/releases/download/lineage-24.0-20261221-r6/lineage-24.0-20261221-r6-UNOFFICIAL-lilac-mirvora.zip",
         "os_sdk_level": 37,
         "os_patch_level": "2026-12-01"
       }
